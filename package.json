@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
+    "lint": "npm run typecheck",
     "test": "vitest run",
     "eval": "vite-node scripts/eval.ts --"
   },
